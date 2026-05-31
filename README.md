@@ -27,4 +27,4 @@ Welcome to my GitHub! I'm a highly motivated 2nd-year Software Engineering stude
 * 🐉 **D&D CLI RPG Game:** A multi-level Java RPG built with strict adherence to OOP principles and design patterns.
 
 ---
-*Feel free to explore my repositories below!*
+*Feel free to explore my repositories!*
