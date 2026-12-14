@@ -8,7 +8,7 @@ Welcome to my GitHub! I'm a highly motivated 3nd-year Software Engineering stude
 - 🎓 Studying at **Ben-Gurion University of the Negev**.
 - 👨‍🏫 **Academic Tutor** for Algorithms Design & Data Structures, simplifying complex theoretical models into practical, intuitive explanations.
 - 💡 Passionate about translating deep algorithmic logic into efficient, robust code and rapidly mastering new technologies.
-- 📫 How to reach me: [**LinkedIn**](https://www.linkedin.com/in/YOUR_LINKEDIN_PROFILE_HERE) | **harelhad100@gmail.com**
+- 📫 How to reach me: [**LinkedIn**](https://www.linkedin.com/in/harel-hadad/) | **harelhad100@gmail.com**
 
 ### 🛠️ Tech Stack & Skills
 
