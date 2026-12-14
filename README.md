@@ -2,7 +2,7 @@
 
 ### 👨‍💻 Software Engineering B.Sc. Student @ Ben-Gurion University | Academic Tutor
 
-Welcome to my GitHub! I'm a highly motivated 2nd-year Software Engineering student (GPA: 91) with a strong foundation in theoretical computer science, data structures, and complex problem-solving.
+Welcome to my GitHub! I'm a highly motivated 3nd-year Software Engineering student (GPA: 91) with a strong foundation in theoretical computer science, data structures, and complex problem-solving.
 
 ### 🚀 About Me
 - 🎓 Studying at **Ben-Gurion University of the Negev**.
